@@ -3,7 +3,7 @@
 Short write-ups of things that broke while building AI voice agents, and the fix that held.
 One finding per file: what broke, why, the fix with code, and when not to use it.
 
-_6 notes so far._
+_7 notes so far._
 
 ---
 
@@ -28,6 +28,7 @@ _6 notes so far._
 ### LLM pipelines
 
 - [Check the field the rule is about, not the proof the model attached](llm-pipelines/check-the-field-the-rule-is-about.md) - 2026-12-28
+- [Never let an empty model answer count as a verdict](llm-pipelines/never-let-an-empty-model-answer-count-as-a-verdict.md) - 2026-12-28
 
 ### Testing
 
